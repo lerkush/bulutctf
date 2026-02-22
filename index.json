@@ -1,0 +1,29 @@
+{
+  "title": "Kayıp Sunucu Dosyaları — Linux CTF",
+  "description": "Şirkete sızılmış bir sunucuda gizli mesajı parça parça topla! 10 soruluk temel Linux & Bash CTF.",
+  "difficulty": "Beginner",
+  "time": "30",
+  "details": {
+    "intro": {
+      "text": "intro.md"
+    },
+    "steps": [
+      { "title": "Soru 1 — Kim olduğunu öğren",         "text": "step1/text.md",  "verify": "step1/verify.sh"  },
+      { "title": "Soru 2 — Gizli dosyayı bul",           "text": "step2/text.md",  "verify": "step2/verify.sh"  },
+      { "title": "Soru 3 — Şifreli mesajı çöz",          "text": "step3/text.md",  "verify": "step3/verify.sh"  },
+      { "title": "Soru 4 — Log avcısı",                  "text": "step4/text.md",  "verify": "step4/verify.sh"  },
+      { "title": "Soru 5 — Dosya dedektifi",             "text": "step5/text.md",  "verify": "step5/verify.sh"  },
+      { "title": "Soru 6 — İzin sorunu",                 "text": "step6/text.md",  "verify": "step6/verify.sh"  },
+      { "title": "Soru 7 — Süreç takibi",                "text": "step7/text.md",  "verify": "step7/verify.sh"  },
+      { "title": "Soru 8 — Bash script yaz",             "text": "step8/text.md",  "verify": "step8/verify.sh"  },
+      { "title": "Soru 9 — Pipeline ustası",             "text": "step9/text.md",  "verify": "step9/verify.sh"  },
+      { "title": "Soru 10 — Final: Her şeyi birleştir",  "text": "step10/text.md", "verify": "step10/verify.sh" }
+    ],
+    "finish": {
+      "text": "finish.md"
+    }
+  },
+  "backend": {
+    "imageid": "ubuntu"
+  }
+}
